@@ -1,0 +1,122 @@
+[
+  {
+    "lines": 12,
+    "arm": "full",
+    "n": 6,
+    "tokens": 5353,
+    "mean_s": 4.21905835000022,
+    "quality": 1.0,
+    "verdict": 6,
+    "failed": []
+  },
+  {
+    "lines": 12,
+    "arm": "compact",
+    "n": 6,
+    "tokens": 3607,
+    "mean_s": 1.9102183333331293,
+    "quality": 1.0,
+    "verdict": 6,
+    "failed": []
+  },
+  {
+    "lines": 12,
+    "arm": "meko",
+    "n": 6,
+    "tokens": 3607,
+    "mean_s": 2.466014633332937,
+    "quality": 1.0,
+    "verdict": 6,
+    "failed": []
+  },
+  {
+    "lines": 24,
+    "arm": "full",
+    "n": 6,
+    "tokens": 8928,
+    "mean_s": 2.090518349999911,
+    "quality": 1.0,
+    "verdict": 6,
+    "failed": []
+  },
+  {
+    "lines": 24,
+    "arm": "compact",
+    "n": 6,
+    "tokens": 4832,
+    "mean_s": 1.9611265166677185,
+    "quality": 1.0,
+    "verdict": 6,
+    "failed": []
+  },
+  {
+    "lines": 24,
+    "arm": "meko",
+    "n": 6,
+    "tokens": 4832,
+    "mean_s": 2.4138592166673334,
+    "quality": 1.0,
+    "verdict": 6,
+    "failed": []
+  },
+  {
+    "lines": 48,
+    "arm": "full",
+    "n": 6,
+    "tokens": 16100,
+    "mean_s": 2.9116794499999137,
+    "quality": 1.0,
+    "verdict": 6,
+    "failed": []
+  },
+  {
+    "lines": 48,
+    "arm": "compact",
+    "n": 6,
+    "tokens": 7262,
+    "mean_s": 2.0923427666669645,
+    "quality": 0.9333333333333333,
+    "verdict": 6,
+    "failed": []
+  },
+  {
+    "lines": 48,
+    "arm": "meko",
+    "n": 6,
+    "tokens": 7262,
+    "mean_s": 2.560666466665983,
+    "quality": 0.9333333333333333,
+    "verdict": 6,
+    "failed": []
+  },
+  {
+    "lines": 0,
+    "arm": "full",
+    "n": 18,
+    "tokens": 30381,
+    "mean_s": 3.073752050000015,
+    "quality": 1.0,
+    "verdict": 18,
+    "failed": []
+  },
+  {
+    "lines": 0,
+    "arm": "compact",
+    "n": 18,
+    "tokens": 15701,
+    "mean_s": 1.987895872222604,
+    "quality": 0.9777777777777777,
+    "verdict": 18,
+    "failed": []
+  },
+  {
+    "lines": 0,
+    "arm": "meko",
+    "n": 18,
+    "tokens": 15701,
+    "mean_s": 2.4801801055554176,
+    "quality": 0.9777777777777777,
+    "verdict": 18,
+    "failed": []
+  }
+]

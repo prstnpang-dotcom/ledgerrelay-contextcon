@@ -1,0 +1,34 @@
+{
+  "full": {
+    "prompt": 6751,
+    "completion": 595,
+    "tokens": 7346,
+    "api_usd": 0,
+    "revenue": 10,
+    "profit": 10,
+    "citations": 10,
+    "margin": 10,
+    "verdict": 9,
+    "mean_tokens": 734.6,
+    "mean_s": 1.6517825599992648,
+    "median_s": 1.6626159500010544,
+    "mean_quality": 0.98,
+    "mean_meko_s": 0
+  },
+  "meko": {
+    "prompt": 4747,
+    "completion": 573,
+    "tokens": 5320,
+    "api_usd": 0,
+    "revenue": 10,
+    "profit": 10,
+    "citations": 10,
+    "margin": 10,
+    "verdict": 10,
+    "mean_tokens": 532.0,
+    "mean_s": 2.0144917299985536,
+    "median_s": 1.97236404999785,
+    "mean_quality": 1.0,
+    "mean_meko_s": 0.4226631499965151
+  }
+}

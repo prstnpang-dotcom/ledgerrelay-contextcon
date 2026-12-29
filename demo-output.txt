@@ -1,0 +1,9 @@
+REPLAY / 18 synthetic filings / 54 workflows
+full     30,381 tokens   18/18 verdicts   100.00% raw quality
+compact  15,701 tokens   18/18 verdicts   97.78% raw quality
+meko     15,701 tokens   18/18 verdicts   97.78% raw quality
+Restart proof / 36 memories
+Review 16 / compact / model 0.101765 / source 10.1765%
+Review 16 / meko / model 0.101765 / source 10.1765%
+Review 18 / meko / model 0.100526 / source 10.0526%
+Review 18 / compact / model 0.100526 / source 10.0526%

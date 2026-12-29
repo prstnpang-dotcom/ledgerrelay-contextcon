@@ -1,0 +1,211 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>LedgerRelay • Evidence review</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5f0;color:#142e36;font:16px/1.5 system-ui;font-variant-numeric:tabular-nums}
+main{max-width:990px;margin:auto;padding:5vw 4vw}header{border-top:4px solid;padding:16px 0;font-size:12px;letter-spacing:.14em;font-weight:bold}
+h1{font:normal clamp(36px,5vw,62px)/1.05 Georgia;margin:24px 0 14px;letter-spacing:-.035em}h2{font-size:21px;margin:36px 0 12px}
+em{color:#00776b;font-style:normal}p{max-width:760px;color:#43585e}section{background:white;border:1px solid #d7ded9;border-radius:12px;padding:20px;margin:24px 0;overflow:auto}
+table{border-collapse:collapse;width:100%;min-width:590px}th,td{text-align:right;padding:10px 5px;border-bottom:1px solid #ddd}th{font-size:12px}td:first-child,th:first-child{text-align:left}
+.bar{height:9px;margin:6px 0;background:#536f88;border-radius:3px}.meko{background:#008573}.compact{background:#ac792e}
+summary{cursor:pointer;display:grid;grid-template-columns:24px 1fr 1fr 118px;gap:12px;align-items:center;padding:14px 0}details{border-bottom:1px solid #c5d1cf}summary:hover{color:#00776b}small{font-size:13px;color:#486267}pre{white-space:pre-wrap;background:#132d36;color:#edf7ef;padding:20px;border-radius:8px;overflow-wrap:anywhere}footer{margin:36px 0}a{color:#006b64}
+@media(max-width:600px){summary{grid-template-columns:20px 1fr 92px}summary div{grid-column:2/4;grid-row:2}section{padding:10px}body{font-size:14px}}
+</style><main><header>LEDGERRELAY &nbsp; / &nbsp; CONTEXTCON 08 &nbsp; · &nbsp; LOCAL RUN</header><h1><em>27.58% fewer tokens</em><br>with a narrower evidence trail</h1>
+<p>Three agents check whether FY26 operating margin reaches 10%. Ten fictional filings, paired by report. Results below use the revised extractor on previously inspected examples.</p>
+<section><table><tr><th>Handoff</th><th>Total tokens</th><th>Per case</th><th>Mean s</th><th>Median s</th><th>Verdicts</th><th>Quality</th></tr><tr><td>Full report<div class="bar full" style="width:100.0%"></div></td>
+    <td>7,346</td><td>734.6</td><td>1.65</td><td>1.66</td>
+    <td>9/10</td><td>98%</td></tr><tr><td>Meko memory<div class="bar meko" style="width:72.42036482439423%"></div></td>
+    <td>5,320</td><td>532.0</td><td>2.01</td><td>1.97</td>
+    <td>10/10</td><td>100%</td></tr><tr><td>Compact local<div class="bar compact" style="width:72.42036482439423%"></div></td>
+    <td>5,320</td><td>532.0</td><td>1.54</td><td>1.52</td>
+    <td>10/10</td><td>100%</td></tr></table><small>Direct API cost $0 for every run. Local compute and embedding work are outside the token meter.</small></section>
+<p>The compact control matched Meko’s token count. Sending fewer lines explains the saving here. Meko added persistence and retrieval, with extra latency.</p>
+<h2>Inspect the evidence</h2><small>Expand a report for the source and retrieved records. Blue = full prompt path · Green = Meko path. Bars show total model tokens.</small><details><summary><b>+</b><strong>01 · Aster Quay</strong><div><div class=bar style="width:91.125%"></div><div class="bar meko" style="width:65.875%"></div></div><span>729 → 527</span></summary>
+    <b>Human: Pass · Full: Pass · Meko: Pass</b>
+    <p>Reference margin 15.0% · Full 1.63s · Meko 2.40s</p>
+    <pre>FILING / USD million
+L1 FY26 Revenue: 200
+L2 FY26 Gross profit: 80
+L3 FY26 Cash from operations: 51
+L4 FY26 Operating profit: 30
+L5 FY26 Closing inventory: 20
+L6 FY26 Net income: 24
+L7 FY25 Revenue: 180
+L8 FY26 Capital expenditure: 15
+L9 FY26 Adjusted operating profit: 42
+L10 FY25 Operating profit: 38
+
+REVIEWER RETRIEVAL
+Analysis: {&quot;margin&quot;: 15.0}
+Extract: {&quot;revenue_line&quot;: 1, &quot;profit_line&quot;: 4, &quot;revenue&quot;: 200, &quot;profit&quot;: 30}
+L1 FY26 Revenue: 200
+L4 FY26 Operating profit: 30</pre></details><details><summary><b>+</b><strong>02 · Birch Loom</strong><div><div class=bar style="width:91.625%"></div><div class="bar meko" style="width:66.125%"></div></div><span>733 → 529</span></summary>
+    <b>Human: Fail · Full: Fail · Meko: Fail</b>
+    <p>Reference margin 8.0% · Full 1.73s · Meko 1.83s</p>
+    <pre>FILING / USD million
+L1 FY25 Operating profit: 40
+L2 FY26 Revenue: 400
+L3 FY26 Gross profit: 160
+L4 FY26 Cash from operations: 53
+L5 FY26 Operating profit: 32
+L6 FY26 Closing inventory: 21
+L7 FY26 Net income: 26
+L8 FY25 Revenue: 380
+L9 FY26 Capital expenditure: 16
+L10 FY26 Adjusted operating profit: 44
+
+REVIEWER RETRIEVAL
+Extract: {&quot;revenue_line&quot;: 2, &quot;profit_line&quot;: 5, &quot;revenue&quot;: 400, &quot;profit&quot;: 32}
+L2 FY26 Revenue: 400
+L5 FY26 Operating profit: 32
+Analysis: {&quot;margin&quot;: 8.0}</pre></details><details><summary><b>+</b><strong>03 · Cedar Halo</strong><div><div class=bar style="width:91.25%"></div><div class="bar meko" style="width:66.5%"></div></div><span>730 → 532</span></summary>
+    <b>Human: Pass · Full: Fail · Meko: Pass</b>
+    <p>Reference margin 10.0% · Full 1.71s · Meko 1.96s</p>
+    <pre>FILING / USD million
+L1 FY26 Adjusted operating profit: 37
+L2 FY25 Operating profit: 33
+L3 FY26 Revenue: 250
+L4 FY26 Gross profit: 100
+L5 FY26 Cash from operations: 46
+L6 FY26 Operating profit: 25
+L7 FY26 Closing inventory: 22
+L8 FY26 Net income: 19
+L9 FY25 Revenue: 230
+L10 FY26 Capital expenditure: 17
+
+REVIEWER RETRIEVAL
+Extract: {&quot;revenue_line&quot;: 3, &quot;profit_line&quot;: 6, &quot;revenue&quot;: 250, &quot;profit&quot;: 25}
+L3 FY26 Revenue: 250
+L6 FY26 Operating profit: 25
+Analysis: {&quot;margin&quot;: 10.0}</pre></details><details><summary><b>+</b><strong>04 · Dune Spindle</strong><div><div class=bar style="width:91.25%"></div><div class="bar meko" style="width:66.25%"></div></div><span>730 → 530</span></summary>
+    <b>Human: Fail · Full: Fail · Meko: Fail</b>
+    <p>Reference margin -2.0% · Full 1.55s · Meko 1.98s</p>
+    <pre>FILING / USD million
+L1 FY26 Capital expenditure: 18
+L2 FY26 Adjusted operating profit: 2
+L3 FY25 Operating profit: -2
+L4 FY26 Revenue: 500
+L5 FY26 Gross profit: 200
+L6 FY26 Cash from operations: 11
+L7 FY26 Operating profit: -10
+L8 FY26 Closing inventory: 23
+L9 FY26 Net income: -16
+L10 FY25 Revenue: 480
+
+REVIEWER RETRIEVAL
+Analysis: {&quot;margin&quot;: -2.0}
+Extract: {&quot;revenue_line&quot;: 4, &quot;profit_line&quot;: 7, &quot;revenue&quot;: 500, &quot;profit&quot;: -10}
+L4 FY26 Revenue: 500
+L7 FY26 Operating profit: -10</pre></details><details><summary><b>+</b><strong>05 · Ember Wharf</strong><div><div class=bar style="width:94.0%"></div><div class="bar meko" style="width:67.5%"></div></div><span>752 → 540</span></summary>
+    <b>Human: Pass · Full: Pass · Meko: Pass</b>
+    <p>Reference margin 15.0% · Full 1.63s · Meko 2.12s</p>
+    <pre>FILING / USD million
+L1 FY25 Revenue: 780
+L2 FY26 Capital expenditure: 19
+L3 FY26 Adjusted operating profit: 132
+L4 FY25 Operating profit: 128
+L5 FY26 Revenue: 800
+L6 FY26 Gross profit: 320
+L7 FY26 Cash from operations: 141
+L8 FY26 Operating profit: 120
+L9 FY26 Closing inventory: 24
+L10 FY26 Net income: 114
+
+REVIEWER RETRIEVAL
+Analysis: {&quot;margin&quot;: 15.0}
+Extract: {&quot;revenue_line&quot;: 5, &quot;profit_line&quot;: 8, &quot;revenue&quot;: 800, &quot;profit&quot;: 120}
+L5 FY26 Revenue: 800
+L8 FY26 Operating profit: 120</pre></details><details><summary><b>+</b><strong>06 · Frost Reed</strong><div><div class=bar style="width:91.25%"></div><div class="bar meko" style="width:65.75%"></div></div><span>730 → 526</span></summary>
+    <b>Human: Fail · Full: Fail · Meko: Fail</b>
+    <p>Reference margin 9.0% · Full 1.49s · Meko 2.01s</p>
+    <pre>FILING / USD million
+L1 FY26 Net income: 48
+L2 FY25 Revenue: 580
+L3 FY26 Capital expenditure: 20
+L4 FY26 Adjusted operating profit: 66
+L5 FY25 Operating profit: 62
+L6 FY26 Revenue: 600
+L7 FY26 Gross profit: 240
+L8 FY26 Cash from operations: 75
+L9 FY26 Operating profit: 54
+L10 FY26 Closing inventory: 25
+
+REVIEWER RETRIEVAL
+Extract: {&quot;revenue_line&quot;: 6, &quot;profit_line&quot;: 9, &quot;revenue&quot;: 600, &quot;profit&quot;: 54}
+L6 FY26 Revenue: 600
+L9 FY26 Operating profit: 54
+Analysis: {&quot;margin&quot;: 9.0}</pre></details><details><summary><b>+</b><strong>07 · Gale Prism</strong><div><div class=bar style="width:92.25%"></div><div class="bar meko" style="width:67.5%"></div></div><span>738 → 540</span></summary>
+    <b>Human: Pass · Full: Pass · Meko: Pass</b>
+    <p>Reference margin 10.0% · Full 1.69s · Meko 1.96s</p>
+    <pre>FILING / USD million
+L1 FY26 Closing inventory: 26
+L2 FY26 Net income: 26
+L3 FY25 Revenue: 300
+L4 FY26 Capital expenditure: 21
+L5 FY26 Adjusted operating profit: 44
+L6 FY25 Operating profit: 40
+L7 FY26 Revenue: 320
+L8 FY26 Gross profit: 128
+L9 FY26 Cash from operations: 53
+L10 FY26 Operating profit: 32
+
+REVIEWER RETRIEVAL
+Extract: {&quot;revenue_line&quot;: 7, &quot;profit_line&quot;: 10, &quot;revenue&quot;: 320, &quot;profit&quot;: 32}
+L7 FY26 Revenue: 320
+L10 FY26 Operating profit: 32
+Analysis: {&quot;margin&quot;: 10.0}</pre></details><details><summary><b>+</b><strong>08 · Haven Slate</strong><div><div class=bar style="width:89.5%"></div><div class="bar meko" style="width:65.25%"></div></div><span>716 → 522</span></summary>
+    <b>Human: Fail · Full: Fail · Meko: Fail</b>
+    <p>Reference margin 0.0% · Full 1.75s · Meko 1.95s</p>
+    <pre>FILING / USD million
+L1 FY26 Operating profit: 0
+L2 FY26 Closing inventory: 27
+L3 FY26 Net income: -6
+L4 FY25 Revenue: 130
+L5 FY26 Capital expenditure: 22
+L6 FY26 Adjusted operating profit: 12
+L7 FY25 Operating profit: 8
+L8 FY26 Revenue: 150
+L9 FY26 Gross profit: 60
+L10 FY26 Cash from operations: 21
+
+REVIEWER RETRIEVAL
+Extract: {&quot;revenue_line&quot;: 8, &quot;profit_line&quot;: 1, &quot;revenue&quot;: 150, &quot;profit&quot;: 0}
+L1 FY26 Operating profit: 0
+L8 FY26 Revenue: 150
+Analysis: {&quot;margin&quot;: 0.0}</pre></details><details><summary><b>+</b><strong>09 · Indigo Span</strong><div><div class=bar style="width:92.625%"></div><div class="bar meko" style="width:66.375%"></div></div><span>741 → 531</span></summary>
+    <b>Human: Pass · Full: Pass · Meko: Pass</b>
+    <p>Reference margin 11.0% · Full 1.63s · Meko 1.94s</p>
+    <pre>FILING / USD million
+L1 FY26 Cash from operations: 120
+L2 FY26 Operating profit: 99
+L3 FY26 Closing inventory: 28
+L4 FY26 Net income: 93
+L5 FY25 Revenue: 880
+L6 FY26 Capital expenditure: 23
+L7 FY26 Adjusted operating profit: 111
+L8 FY25 Operating profit: 107
+L9 FY26 Revenue: 900
+L10 FY26 Gross profit: 360
+
+REVIEWER RETRIEVAL
+Analysis: {&quot;margin&quot;: 11.0}
+Extract: {&quot;revenue_line&quot;: 9, &quot;profit_line&quot;: 2, &quot;revenue&quot;: 900, &quot;profit&quot;: 99}
+L2 FY26 Operating profit: 99
+L9 FY26 Revenue: 900</pre></details><details><summary><b>+</b><strong>10 · Jade Cove</strong><div><div class=bar style="width:93.375%"></div><div class="bar meko" style="width:67.875%"></div></div><span>747 → 543</span></summary>
+    <b>Human: Fail · Full: Fail · Meko: Fail</b>
+    <p>Reference margin 9.5% · Full 1.70s · Meko 2.01s</p>
+    <pre>FILING / USD million
+L1 FY26 Gross profit: 400
+L2 FY26 Cash from operations: 116
+L3 FY26 Operating profit: 95
+L4 FY26 Closing inventory: 29
+L5 FY26 Net income: 89
+L6 FY25 Revenue: 980
+L7 FY26 Capital expenditure: 24
+L8 FY26 Adjusted operating profit: 107
+L9 FY25 Operating profit: 103
+L10 FY26 Revenue: 1000
+
+REVIEWER RETRIEVAL
+Analysis: {&quot;margin&quot;: 9.5}
+Extract: {&quot;revenue_line&quot;: 10, &quot;profit_line&quot;: 3, &quot;revenue&quot;: 1000, &quot;profit&quot;: 95}
+L3 FY26 Operating profit: 95
+L10 FY26 Revenue: 1000</pre></details><footer>Quality averages revenue, profit, paired citations, margin and human verdict. <a href="evidence/bound/scores.csv">Download scores</a> · <a href="docs/REPORT.md">First run and limitations</a></footer></main></html>

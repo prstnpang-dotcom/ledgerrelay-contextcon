@@ -1,0 +1,11 @@
+{
+  "meko": "meko 1.20261215.0 (commit 073f3bb)",
+  "sha256": {
+    "fresh.py": "93b8ca089ae9a7223a63bc5afd6048ec6d9dbb7ee5485e910644ded104ffa443",
+    "fresh.md": "e51385ccf4b324d694e28f85aaef9805cc8ee82f9313e921cb4e7e401f0a5a16",
+    "bound.py": "c974157efc85cad3da748b4445f511b38cbf643314556aaab2fc093b5f86b9f7",
+    "ledger.py": "b7104d471bd67e331077ef89239a7a621e6c4110c63f22aa2679d91e4bb06bf0",
+    "meko.py": "0384cea171f62438f0b99db0cd9d7b4472059ba4ee4f57e4443f27731c5d87af",
+    "evidence/scale18/runs.jsonl": "e79e4c271b3038ebbfa063678fecceddf0f83c2aee3e1071b52d29e35898dc13"
+  }
+}

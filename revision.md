@@ -1,0 +1,2 @@
+# Development rerun
+Observed line IDs copied into amounts in round one. Select source lines first, then bind values directly from their right-hand side. No gold labels in that transformation. Both arms use the same change. Explicit threshold wording in both. Reverse order of arms. Same protocol and scorer. Also run a separate compact in-process handoff without Meko to check attribution. Same ten reports were already inspected, so this is regression evidence only.

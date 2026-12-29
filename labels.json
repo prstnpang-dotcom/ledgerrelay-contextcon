@@ -1,0 +1,48 @@
+{
+  "source": "Single human annotator, 24 Dec 2026. Input shown as ordered revenue and operating profit pairs. Threshold inclusive at 10%.",
+  "original": "1010101011",
+  "correction": "Index 10 confirmed by annotator: 95 / 1000 = 9.5%, change to 0.",
+  "final": "1010101010",
+  "pairs": [
+    [
+      200,
+      30
+    ],
+    [
+      400,
+      32
+    ],
+    [
+      250,
+      25
+    ],
+    [
+      500,
+      -10
+    ],
+    [
+      800,
+      120
+    ],
+    [
+      600,
+      54
+    ],
+    [
+      320,
+      32
+    ],
+    [
+      150,
+      0
+    ],
+    [
+      900,
+      99
+    ],
+    [
+      1000,
+      95
+    ]
+  ]
+}

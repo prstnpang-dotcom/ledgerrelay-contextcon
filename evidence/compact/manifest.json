@@ -1,0 +1,14 @@
+{
+  "utc": "2026-12-24T15:20:39.880080+00:00",
+  "python": "3.12.0",
+  "meko": "meko 1.20261215.0 (commit 073f3bb)",
+  "sha256": {
+    "ledger.py": "b7104d471bd67e331077ef89239a7a621e6c4110c63f22aa2679d91e4bb06bf0",
+    "bound.py": "c974157efc85cad3da748b4445f511b38cbf643314556aaab2fc093b5f86b9f7",
+    "revision.md": "7d697aa77e383943bf9473a0719fd4d6337408db705f33c5fb62c8653e2d1fec",
+    "meko.py": "0384cea171f62438f0b99db0cd9d7b4472059ba4ee4f57e4443f27731c5d87af",
+    "cases.json": "938d902c4cd80f35706d5857cc4b844f7c3e331ffb50a02487803e5057e44bf0",
+    "labels.json": "503b0edd1e2d1d817d22f3f42b096ce22010ed51ea85390236e1c44f5913b6da",
+    "protocol.md": "e2765d800ea8b1a4f9b415e541a1b0f19201bd765cba85376c99a0958b1903b7"
+  }
+}

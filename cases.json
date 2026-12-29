@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "name": "Aster Quay",
+    "lines": [
+      "L1 FY26 Revenue: 200",
+      "L2 FY26 Gross profit: 80",
+      "L3 FY26 Cash from operations: 51",
+      "L4 FY26 Operating profit: 30",
+      "L5 FY26 Closing inventory: 20",
+      "L6 FY26 Net income: 24",
+      "L7 FY25 Revenue: 180",
+      "L8 FY26 Capital expenditure: 15",
+      "L9 FY26 Adjusted operating profit: 42",
+      "L10 FY25 Operating profit: 38"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Birch Loom",
+    "lines": [
+      "L1 FY25 Operating profit: 40",
+      "L2 FY26 Revenue: 400",
+      "L3 FY26 Gross profit: 160",
+      "L4 FY26 Cash from operations: 53",
+      "L5 FY26 Operating profit: 32",
+      "L6 FY26 Closing inventory: 21",
+      "L7 FY26 Net income: 26",
+      "L8 FY25 Revenue: 380",
+      "L9 FY26 Capital expenditure: 16",
+      "L10 FY26 Adjusted operating profit: 44"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Cedar Halo",
+    "lines": [
+      "L1 FY26 Adjusted operating profit: 37",
+      "L2 FY25 Operating profit: 33",
+      "L3 FY26 Revenue: 250",
+      "L4 FY26 Gross profit: 100",
+      "L5 FY26 Cash from operations: 46",
+      "L6 FY26 Operating profit: 25",
+      "L7 FY26 Closing inventory: 22",
+      "L8 FY26 Net income: 19",
+      "L9 FY25 Revenue: 230",
+      "L10 FY26 Capital expenditure: 17"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Dune Spindle",
+    "lines": [
+      "L1 FY26 Capital expenditure: 18",
+      "L2 FY26 Adjusted operating profit: 2",
+      "L3 FY25 Operating profit: -2",
+      "L4 FY26 Revenue: 500",
+      "L5 FY26 Gross profit: 200",
+      "L6 FY26 Cash from operations: 11",
+      "L7 FY26 Operating profit: -10",
+      "L8 FY26 Closing inventory: 23",
+      "L9 FY26 Net income: -16",
+      "L10 FY25 Revenue: 480"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Ember Wharf",
+    "lines": [
+      "L1 FY25 Revenue: 780",
+      "L2 FY26 Capital expenditure: 19",
+      "L3 FY26 Adjusted operating profit: 132",
+      "L4 FY25 Operating profit: 128",
+      "L5 FY26 Revenue: 800",
+      "L6 FY26 Gross profit: 320",
+      "L7 FY26 Cash from operations: 141",
+      "L8 FY26 Operating profit: 120",
+      "L9 FY26 Closing inventory: 24",
+      "L10 FY26 Net income: 114"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Frost Reed",
+    "lines": [
+      "L1 FY26 Net income: 48",
+      "L2 FY25 Revenue: 580",
+      "L3 FY26 Capital expenditure: 20",
+      "L4 FY26 Adjusted operating profit: 66",
+      "L5 FY25 Operating profit: 62",
+      "L6 FY26 Revenue: 600",
+      "L7 FY26 Gross profit: 240",
+      "L8 FY26 Cash from operations: 75",
+      "L9 FY26 Operating profit: 54",
+      "L10 FY26 Closing inventory: 25"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Gale Prism",
+    "lines": [
+      "L1 FY26 Closing inventory: 26",
+      "L2 FY26 Net income: 26",
+      "L3 FY25 Revenue: 300",
+      "L4 FY26 Capital expenditure: 21",
+      "L5 FY26 Adjusted operating profit: 44",
+      "L6 FY25 Operating profit: 40",
+      "L7 FY26 Revenue: 320",
+      "L8 FY26 Gross profit: 128",
+      "L9 FY26 Cash from operations: 53",
+      "L10 FY26 Operating profit: 32"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Haven Slate",
+    "lines": [
+      "L1 FY26 Operating profit: 0",
+      "L2 FY26 Closing inventory: 27",
+      "L3 FY26 Net income: -6",
+      "L4 FY25 Revenue: 130",
+      "L5 FY26 Capital expenditure: 22",
+      "L6 FY26 Adjusted operating profit: 12",
+      "L7 FY25 Operating profit: 8",
+      "L8 FY26 Revenue: 150",
+      "L9 FY26 Gross profit: 60",
+      "L10 FY26 Cash from operations: 21"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Indigo Span",
+    "lines": [
+      "L1 FY26 Cash from operations: 120",
+      "L2 FY26 Operating profit: 99",
+      "L3 FY26 Closing inventory: 28",
+      "L4 FY26 Net income: 93",
+      "L5 FY25 Revenue: 880",
+      "L6 FY26 Capital expenditure: 23",
+      "L7 FY26 Adjusted operating profit: 111",
+      "L8 FY25 Operating profit: 107",
+      "L9 FY26 Revenue: 900",
+      "L10 FY26 Gross profit: 360"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Jade Cove",
+    "lines": [
+      "L1 FY26 Gross profit: 400",
+      "L2 FY26 Cash from operations: 116",
+      "L3 FY26 Operating profit: 95",
+      "L4 FY26 Closing inventory: 29",
+      "L5 FY26 Net income: 89",
+      "L6 FY25 Revenue: 980",
+      "L7 FY26 Capital expenditure: 24",
+      "L8 FY26 Adjusted operating profit: 107",
+      "L9 FY25 Operating profit: 103",
+      "L10 FY26 Revenue: 1000"
+    ]
+  }
+]

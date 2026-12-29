@@ -1,0 +1,18 @@
+{
+  "compact": {
+    "prompt": 4747,
+    "completion": 573,
+    "tokens": 5320,
+    "api_usd": 0,
+    "revenue": 10,
+    "profit": 10,
+    "citations": 10,
+    "margin": 10,
+    "verdict": 10,
+    "mean_tokens": 532.0,
+    "mean_s": 1.5352607800006808,
+    "median_s": 1.5227832499986107,
+    "mean_quality": 1.0,
+    "mean_meko_s": 0
+  }
+}
